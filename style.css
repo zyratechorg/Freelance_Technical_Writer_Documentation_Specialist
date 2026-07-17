@@ -784,18 +784,22 @@ body.light-theme .navbar {
 .process-wrapper {
     position: relative;
     display: flex;
+    flex-direction: column;
     gap: 4rem;
 }
 
 .process-sticky {
-    width: 40%;
-    position: sticky;
-    top: 150px;
-    height: max-content;
+    width: 100%;
+    text-align: center;
+}
+
+.process-sticky p {
+    margin: 0 auto;
+    max-width: 600px;
 }
 
 .process-steps {
-    width: 60%;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 4rem;
