@@ -860,10 +860,11 @@ body.light-theme .navbar {
     width: 100%;
     height: auto;
     max-height: 450px;
-    object-fit: contain;
-    object-position: left center;
-    border-radius: 8px;
-    margin-bottom: 1rem !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: var(--radius-md);
+    margin-top: 1.5rem !important;
+    margin-bottom: 0 !important;
 }
 
 /* =========================================
